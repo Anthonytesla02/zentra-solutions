@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Site content (company info, services, projects) lives in src/components/site/data.ts — single source for all pages.
+- Contact form inserts via server function (src/lib/contact.functions.ts) into contact_submissions with the admin client; RLS has no public policies so visitors can't read submissions.
