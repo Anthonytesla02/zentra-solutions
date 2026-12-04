@@ -1,14 +1,16 @@
-# Welcome to your Lovable project
+# Zentra Solutions
+
+Build a sleep modern website about my business, Zentra Solutions. We are an IT solutions agency versed in web and app development and others. Make sure it has all the required pages and contact pages/form as well as the current applications we're working on, med-pilot-ai.ai.studio  . Include everything essential. It's a startup company in Ghana founded by Andrews Lartey. Location is Afienya - Apolonia Rd, Accra, Ghana. Check my repo for cool related cool projects that you can include in the Projects sections
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/d84e03da-8bf0-4e9d-9153-c3272751baaa).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +22,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
